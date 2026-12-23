@@ -97,9 +97,11 @@ export function DealsInProgress({ summary }: { summary: DashboardSummary }) {
             <strong className="o-dash-meta-strong">
               {money(pipeline.weighted.value)}
             </strong>{" "}
-            · {pipeline.weighted.coveredCount} of{" "}
-            {formatCount(pipeline.count, "deal")} covered · Based on{" "}
-            {pipeline.weighted.windowDays}-day stage win rates
+            · Covers {pipeline.weighted.coveredCount} of{" "}
+            {formatCount(pipeline.count, "deal")} (
+            {money(pipeline.weighted.coveredValue)} of {money(pipeline.total)})
+            · From the workspace's {pipeline.weighted.windowDays}-day win rates
+            by stage
           </p>
         ) : null}
         <ul className="o-crm-dash-list">

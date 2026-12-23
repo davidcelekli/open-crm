@@ -59,7 +59,7 @@ export const dashboardTools = {
             ),
           })
           .describe(
-            "Uses the workspace's recorded stage visits for deals that closed in the history window, even when the open pipeline is scoped to the caller. Stage win rates are null below the sample minimum. Check coverage before quoting the estimate.",
+            "Uses the workspace's recorded stage visits for deals that closed in the history window, even when the open pipeline is scoped to the caller. A stage's win rate is won over closed deals recorded at that stage; closed counts lost and unqualified deals, so it differs from performance.winRate, which leaves unqualified out. A stage a deal skipped doesn't count it. Win rates are null below the sample minimum. Check coverage before quoting the estimate.",
           ),
       }),
       closingThisMonth: total,
